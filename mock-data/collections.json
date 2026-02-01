@@ -1,0 +1,47 @@
+[
+  {
+    "handle": "bars-stationen",
+    "title": "Bars & Stationen",
+    "description": "Unsere mobilen Bars und Stationen machen dein Event zum Highlight",
+    "heroImage": {
+      "url": "/mock/placeholder.svg",
+      "alt": "Bars und Stationen"
+    }
+  },
+  {
+    "handle": "fotowaende",
+    "title": "Fotowände",
+    "description": "Elegante Fotowände für unvergessliche Erinnerungen",
+    "heroImage": {
+      "url": "/mock/placeholder.svg",
+      "alt": "Fotowände"
+    }
+  },
+  {
+    "handle": "schilder-sitzplaene",
+    "title": "Schilder & Sitzpläne",
+    "description": "Individuelle Schilder und Sitzpläne für deine Feier",
+    "heroImage": {
+      "url": "/mock/placeholder.svg",
+      "alt": "Schilder und Sitzpläne"
+    }
+  },
+  {
+    "handle": "highlights",
+    "title": "Highlights",
+    "description": "Besondere Highlights, die deine Gäste begeistern",
+    "heroImage": {
+      "url": "/mock/placeholder.svg",
+      "alt": "Highlights"
+    }
+  },
+  {
+    "handle": "tischdekoration",
+    "title": "Tischdekoration",
+    "description": "Elegante Tischdekoration nach deinem Geschmack konfigurieren",
+    "heroImage": {
+      "url": "/mock/placeholder.svg",
+      "alt": "Tischdekoration"
+    }
+  }
+]

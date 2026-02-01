@@ -1,0 +1,92 @@
+[
+  {
+    "id": "vase_1",
+    "slot": "vase",
+    "title": "Klassische Glasvase mit weißen Rosen",
+    "image": {
+      "url": "/mock/vase_1.jpg",
+      "alt": "Klassische Glasvase mit weißen Rosen"
+    },
+    "promptHint": "tall clear glass vase with elegant white roses"
+  },
+  {
+    "id": "vase_2",
+    "slot": "vase",
+    "title": "Rustikale Vase mit Wildblumen",
+    "image": {
+      "url": "/mock/vase_2.jpg",
+      "alt": "Rustikale Vase mit Wildblumen"
+    },
+    "promptHint": "rustic ceramic vase with colorful wildflowers and greenery"
+  },
+  {
+    "id": "vase_3",
+    "slot": "vase",
+    "title": "Moderne Vase mit Pampasgras",
+    "image": {
+      "url": "/mock/vase_3.jpg",
+      "alt": "Moderne Vase mit Pampasgras"
+    },
+    "promptHint": "modern minimalist vase with dried pampas grass"
+  },
+  {
+    "id": "napkin_1",
+    "slot": "napkin",
+    "title": "Beige Leinenservietten",
+    "image": {
+      "url": "/mock/servietten_1.webp",
+      "alt": "Beige Leinenservietten"
+    },
+    "promptHint": "beige linen napkins folded elegantly"
+  },
+  {
+    "id": "napkin_2",
+    "slot": "napkin",
+    "title": "Weiße Stoffservietten mit Goldring",
+    "image": {
+      "url": "/mock/servietten_2.webp",
+      "alt": "Weiße Stoffservietten mit Goldring"
+    },
+    "promptHint": "white cloth napkins with gold napkin rings"
+  },
+  {
+    "id": "napkin_3",
+    "slot": "napkin",
+    "title": "Terracotta Servietten",
+    "image": {
+      "url": "/mock/servietten_3.webp",
+      "alt": "Terracotta Servietten"
+    },
+    "promptHint": "terracotta colored napkins with natural fiber texture"
+  },
+  {
+    "id": "candle_1",
+    "slot": "candleholder",
+    "title": "Klassische weiße Kerzenständer",
+    "image": {
+      "url": "/mock/kerzen_1.jpg",
+      "alt": "Klassische weiße Kerzenständer"
+    },
+    "promptHint": "classic white pillar candles in simple glass holders"
+  },
+  {
+    "id": "candle_2",
+    "slot": "candleholder",
+    "title": "Gold Kerzenhalter",
+    "image": {
+      "url": "/mock/kerzen_2.webp",
+      "alt": "Gold Kerzenhalter"
+    },
+    "promptHint": "elegant gold metal candle holders with taper candles"
+  },
+  {
+    "id": "candle_3",
+    "slot": "candleholder",
+    "title": "Teelichter in Bernsteinglas",
+    "image": {
+      "url": "/mock/kerzen_3.jpg",
+      "alt": "Teelichter in Bernsteinglas"
+    },
+    "promptHint": "amber glass tea light holders with warm glow"
+  }
+]

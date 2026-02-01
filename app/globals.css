@@ -1,0 +1,99 @@
+@import 'tailwindcss';
+
+/* Custom theme configuration for Tailwind v4 */
+@theme {
+  --color-warm-beige: #f5f1ed;
+  --color-warm-gray: #e8e4df;
+  --color-charcoal: #2c2c2c;
+  --color-muted-gray: #6b6b6b;
+  --color-accent-beige: #e6ddd5;
+
+  --font-family-sans: 'Inter', system-ui, sans-serif;
+
+  --radius-card: 16px;
+
+  --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.06);
+  --shadow-card-hover: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-charcoal antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-bold;
+  }
+
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl leading-tight;
+  }
+
+  h2 {
+    @apply text-3xl md:text-4xl lg:text-5xl leading-tight;
+  }
+
+  h3 {
+    @apply text-2xl md:text-3xl leading-snug;
+  }
+
+  p {
+    @apply text-base md:text-lg leading-relaxed;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-full 
+           bg-muted-gray text-white font-medium
+           hover:bg-charcoal transition-colors duration-200
+           focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-muted-gray
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-full 
+           border-2 border-charcoal text-charcoal font-medium
+           hover:bg-charcoal hover:text-white transition-colors duration-200
+           focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-charcoal
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-link {
+    @apply inline-flex items-center text-charcoal font-medium
+           hover:text-muted-gray transition-colors duration-200
+           focus:outline-none focus:underline;
+  }
+
+  .card {
+    @apply bg-white rounded-card shadow-card overflow-hidden
+           transition-shadow duration-200 hover:shadow-card-hover;
+  }
+
+  .section-beige {
+    @apply bg-warm-beige;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 rounded-lg border border-gray-300
+           focus:outline-none focus:ring-2 focus:ring-muted-gray focus:border-transparent
+           disabled:bg-gray-100 disabled:cursor-not-allowed;
+  }
+
+  .label {
+    @apply block text-sm font-medium text-charcoal mb-2;
+  }
+}

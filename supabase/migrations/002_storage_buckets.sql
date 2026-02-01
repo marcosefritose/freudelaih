@@ -1,0 +1,31 @@
+-- Create storage buckets for FreudeLeih
+
+-- Note: These need to be run manually in Supabase dashboard or via Supabase CLI
+-- as storage buckets are not created through SQL migrations in the standard way.
+
+-- Instructions for manual setup:
+-- 
+-- 1. Go to Supabase Dashboard > Storage
+-- 
+-- 2. Create bucket: user-uploads
+--    - Name: user-uploads
+--    - Public: false (private)
+--    - File size limit: 8MB
+--    - Allowed MIME types: image/jpeg, image/png, image/webp
+-- 
+-- 3. Create bucket: generated-previews
+--    - Name: generated-previews
+--    - Public: true
+--    - File size limit: 10MB
+--    - Allowed MIME types: image/jpeg, image/png, image/webp
+-- 
+-- 4. For user-uploads bucket, add RLS policies:
+--    - Allow authenticated uploads (or use signed URLs with service role)
+-- 
+-- 5. For generated-previews bucket, add RLS policies:
+--    - Allow public read access
+--    - Allow service role to upload
+
+-- Alternative: Use Supabase CLI
+-- supabase storage create user-uploads --public false --allowed-mime-types "image/jpeg,image/png,image/webp" --file-size-limit 8MB
+-- supabase storage create generated-previews --public true --allowed-mime-types "image/jpeg,image/png,image/webp" --file-size-limit 10MB

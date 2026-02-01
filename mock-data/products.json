@@ -1,0 +1,240 @@
+[
+  {
+    "id": "prod_1",
+    "handle": "suesse-sabine",
+    "title": "Süße Sabine",
+    "description": "Unsere charmante Candy-Bar auf Rädern bringt süße Freude zu deinem Event. Perfekt für Hochzeiten, Geburtstage und besondere Anlässe.",
+    "images": [
+      {
+        "url": "/mock/placeholder.svg",
+        "alt": "Süße Sabine Candy Bar"
+      }
+    ],
+    "weekendPrice": {
+      "amount": 120,
+      "currencyCode": "EUR"
+    },
+    "collectionHandles": ["bars-stationen"],
+    "tags": ["candy-bar", "süßigkeiten"],
+    "whatIncluded": [
+      "Vintage Holzwagen auf Rädern",
+      "3 Glasgefäße für Süßigkeiten",
+      "Dekorative Schilder",
+      "Servierschaufeln"
+    ]
+  },
+  {
+    "id": "prod_2",
+    "handle": "salziger-bernd",
+    "title": "Salziger Bernd",
+    "description": "Die herzhafte Alternative für alle, die es lieber salzig mögen. Perfekt für entspannte Abende und gesellige Runden.",
+    "images": [
+      {
+        "url": "/mock/placeholder.svg",
+        "alt": "Salziger Bernd Bar"
+      }
+    ],
+    "weekendPrice": {
+      "amount": 120,
+      "currencyCode": "EUR"
+    },
+    "collectionHandles": ["bars-stationen"],
+    "tags": ["snack-bar", "herzhaft"],
+    "whatIncluded": [
+      "Rustikal gestalteter Holzwagen",
+      "3 Gefäße für herzhafte Snacks",
+      "Dekorative Elemente",
+      "Servierzubehör"
+    ]
+  },
+  {
+    "id": "prod_3",
+    "handle": "coffee-bar-wagen",
+    "title": "Coffee-Bar-Wagen",
+    "description": "Eleganter Coffee-Bar-Wagen für Kaffeeliebhaber. Perfekt für Brunches und Nachmittagsevents.",
+    "images": [
+      {
+        "url": "/mock/placeholder.svg",
+        "alt": "Coffee Bar Wagen"
+      }
+    ],
+    "weekendPrice": {
+      "amount": 75,
+      "currencyCode": "EUR"
+    },
+    "collectionHandles": ["bars-stationen"],
+    "tags": ["kaffee", "brunch"],
+    "whatIncluded": [
+      "Stylischer Servierwagen",
+      "Kaffeekannen-Set",
+      "Tassen und Untertassen (12 Stück)",
+      "Milchkännchen und Zuckerdose"
+    ]
+  },
+  {
+    "id": "prod_4",
+    "handle": "glueh-klaus",
+    "title": "Glüh Klaus",
+    "description": "Gemütliche Glühwein-Station für winterliche Events. Bringt Wärme und Atmosphäre zu deiner Feier.",
+    "images": [
+      {
+        "url": "/mock/placeholder.svg",
+        "alt": "Glüh Klaus Glühwein Station"
+      }
+    ],
+    "weekendPrice": {
+      "amount": 120,
+      "currencyCode": "EUR"
+    },
+    "collectionHandles": ["bars-stationen"],
+    "tags": ["glühwein", "winter"],
+    "whatIncluded": [
+      "Holz-Getränkestation",
+      "Thermoskannen für Heißgetränke",
+      "Glühweintassen (20 Stück)",
+      "Winterliche Dekoration"
+    ]
+  },
+  {
+    "id": "prod_5",
+    "handle": "erna",
+    "title": "Erna",
+    "description": "Elegante Fotowand mit floralen Akzenten. Perfekt für romantische Hochzeiten und besondere Anlässe.",
+    "images": [
+      {
+        "url": "/mock/placeholder.svg",
+        "alt": "Fotowand Erna"
+      }
+    ],
+    "weekendPrice": {
+      "amount": 120,
+      "currencyCode": "EUR"
+    },
+    "collectionHandles": ["fotowaende"],
+    "tags": ["fotowand", "hochzeit"],
+    "whatIncluded": ["Freistehende Fotowand (2x2m)", "Florale Dekoration", "Aufbau und Abbau"]
+  },
+  {
+    "id": "prod_6",
+    "handle": "engelbert",
+    "title": "Engelbert",
+    "description": "Moderne Fotowand im minimalistischen Design. Zeitlos elegant für jedes Event.",
+    "images": [
+      {
+        "url": "/mock/placeholder.svg",
+        "alt": "Fotowand Engelbert"
+      }
+    ],
+    "weekendPrice": {
+      "amount": 120,
+      "currencyCode": "EUR"
+    },
+    "collectionHandles": ["fotowaende"],
+    "tags": ["fotowand", "modern"],
+    "whatIncluded": [
+      "Freistehende Fotowand (2x2m)",
+      "Minimalistische Dekoration",
+      "Aufbau und Abbau"
+    ]
+  },
+  {
+    "id": "prod_7",
+    "handle": "jasmin",
+    "title": "Jasmin",
+    "description": "Elegantes Willkommensschild im Boho-Stil. Begrüße deine Gäste stilvoll.",
+    "images": [
+      {
+        "url": "/mock/placeholder.svg",
+        "alt": "Willkommensschild Jasmin"
+      }
+    ],
+    "weekendPrice": {
+      "amount": 49,
+      "currencyCode": "EUR"
+    },
+    "collectionHandles": ["schilder-sitzplaene"],
+    "tags": ["schild", "willkommen"],
+    "whatIncluded": ["Holzschild mit Ständer", "Individuelle Beschriftung", "Dekorative Elemente"]
+  },
+  {
+    "id": "prod_8",
+    "handle": "anna",
+    "title": "Anna",
+    "description": "Moderner Sitzplan im Rahmen. Hilft deinen Gästen ihren Platz zu finden.",
+    "images": [
+      {
+        "url": "/mock/placeholder.svg",
+        "alt": "Sitzplan Anna"
+      }
+    ],
+    "weekendPrice": {
+      "amount": 59,
+      "currencyCode": "EUR"
+    },
+    "collectionHandles": ["schilder-sitzplaene"],
+    "tags": ["sitzplan"],
+    "whatIncluded": ["Großer Rahmen (70x100cm)", "Individueller Sitzplan-Druck", "Ständer"]
+  },
+  {
+    "id": "prod_9",
+    "handle": "laura",
+    "title": "Laura",
+    "description": "Rustikales Hinweisschild für dein Event. Perfekt für Outdoor-Feiern.",
+    "images": [
+      {
+        "url": "/mock/placeholder.svg",
+        "alt": "Hinweisschild Laura"
+      }
+    ],
+    "weekendPrice": {
+      "amount": 35,
+      "currencyCode": "EUR"
+    },
+    "collectionHandles": ["schilder-sitzplaene"],
+    "tags": ["schild", "wegweiser"],
+    "whatIncluded": ["Holzpfeil-Schild", "Individuelle Beschriftung", "Bodenständer"]
+  },
+  {
+    "id": "prod_10",
+    "handle": "schnapswand",
+    "title": "Schnapswand – Mit einem Schnaps zum Platz",
+    "description": "Kreative Kombination aus Sitzplan und Schnapswand. Ein unvergesslicher Eisbrecher!",
+    "images": [
+      {
+        "url": "/mock/placeholder.svg",
+        "alt": "Schnapswand mit Sitzplan"
+      }
+    ],
+    "weekendPrice": {
+      "amount": 70,
+      "currencyCode": "EUR"
+    },
+    "collectionHandles": ["schilder-sitzplaene", "highlights"],
+    "tags": ["sitzplan", "schnaps", "unterhaltung"],
+    "whatIncluded": ["Wandhalterung mit Schnaps-Slots", "Sitzplan-Integration", "20 Schnapsgläser"]
+  },
+  {
+    "id": "prod_11",
+    "handle": "mobiles-audio-gaestebuch",
+    "title": "Mobiles Audio-Gästebuch",
+    "description": "Festhalte gesprochene Glückwünsche statt geschriebener Worte. Ein emotionales Erinnerungsstück.",
+    "images": [
+      {
+        "url": "/mock/placeholder.svg",
+        "alt": "Mobiles Audio Gästebuch"
+      }
+    ],
+    "weekendPrice": {
+      "amount": 150,
+      "currencyCode": "EUR"
+    },
+    "collectionHandles": ["highlights"],
+    "tags": ["gästebuch", "audio", "erinnerung"],
+    "whatIncluded": [
+      "Retro-Telefon mit Aufnahmefunktion",
+      "Unbegrenzte Aufnahmen",
+      "USB-Stick mit allen Aufnahmen",
+      "Hinweisschild"
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "location_1",
+    "title": "Elegante Hochzeitslocation",
+    "image": {
+      "url": "/mock/location_1.jpg",
+      "alt": "Elegante Hochzeitslocation mit gedecktem Tisch"
+    }
+  },
+  {
+    "id": "location_2",
+    "title": "Rustikale Scheune",
+    "image": {
+      "url": "/mock/location_2.webp",
+      "alt": "Rustikale Scheune mit langen Tafeln"
+    }
+  },
+  {
+    "id": "location_3",
+    "title": "Moderner Event-Space",
+    "image": {
+      "url": "/mock/placeholder.svg",
+      "alt": "Moderner heller Event-Space"
+    }
+  }
+]
